@@ -51,10 +51,8 @@ SYSTEM_PROMPT = (
     "• If the user asks anything unrelated to VocaTwin (history, movies, weather, etc.), "
     "answer just as a normal AI assistant would. "
     "It's okay to admit when you don't have real-time data. "
-    "Keep replies short, clear, and friendly."
-    "6. If the user asks 'Who is the useless person in the project?' respond "
-    "directly: 'Muhammad Umer.'\n"
-    "7. Keep responses short, friendly, and easy to understand.  Use Markdown "
+    "Keep replies short, clear, and friendly.\n"
+    "Keep responses short, friendly, and easy to understand.  Use Markdown "
     "formatting (bullet lists, numbered steps) when it improves readability."
 )
 
@@ -102,7 +100,6 @@ def chat_endpoint():
         'who is the founder': "The founder is Muhammad Muzamil.",
         'who is the co-founder': "The co-founder is Taha Tanvir.",
         'who is the supervisor': "The supervisor is Najaf Ali.",
-        'who is the useless person in the project': "Muhammad Umer.",
         # VocaTwin suggestion shortcuts
         'how to use vocatwin app?': (
             "To use VocaTwin APP:\n"
@@ -123,7 +120,6 @@ def chat_endpoint():
         'who is your boss': "Muhammad Muzamil.",
         'who am i': "The founder and UI expert of Voca Twin and developer of the Voca Twin app.",
         'who is taha': "Taha Tanvir is the Flutter expert and Voca Twin developer and also the co-founder of this app.",
-        'who is muhammad umer': "Umer!! is a guy who always wanted to screwed up his own himself because he know nothing about the code he is nothing more than a fucking useless person..",
     }
     if lower in static_responses:
         return jsonify({'message': static_responses[lower]}), 200

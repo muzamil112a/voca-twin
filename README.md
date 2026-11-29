@@ -25,6 +25,10 @@
 
 </div>
 
+> [!NOTE]
+> **This is my fork of VocaTwin.** The original repository is **[TahaUser5/voca-twin](https://github.com/TahaUser5/voca-twin)**, built together with [Taha Tanvir](https://github.com/TahaUser5).
+> I ([Muhammad Muzamil](https://github.com/muzamil112a)) was the **Founder & UI Lead** of the project: app design, Flutter frontend and project management, and I am a co-author of the original codebase.
+
 ---
 
 ## Table of Contents
